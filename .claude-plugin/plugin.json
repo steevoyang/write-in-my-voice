@@ -1,0 +1,18 @@
+{
+  "name": "write-in-my-voice",
+  "version": "0.1.0",
+  "description": "Teach your AI agent to write like you, using a voice profile built from your own emails, messages, and posts.",
+  "author": {
+    "name": "Stephen Yang"
+  },
+  "homepage": "https://github.com/steevoyang/write-in-my-voice",
+  "repository": "https://github.com/steevoyang/write-in-my-voice",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "voice",
+    "style",
+    "drafting"
+  ],
+  "skills": "./skills/"
+}

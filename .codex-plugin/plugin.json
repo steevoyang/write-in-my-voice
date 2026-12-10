@@ -1,0 +1,35 @@
+{
+  "name": "write-in-my-voice",
+  "version": "0.1.0",
+  "description": "Teach your AI agent to write like you, using a voice profile built from your own emails, messages, and posts.",
+  "author": {
+    "name": "Stephen Yang"
+  },
+  "homepage": "https://github.com/steevoyang/write-in-my-voice",
+  "repository": "https://github.com/steevoyang/write-in-my-voice",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "voice",
+    "style",
+    "drafting"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Write in My Voice",
+    "shortDescription": "Teach your agent to write like you",
+    "longDescription": "Paste 10-20 emails, messages, or posts you wrote yourself. The skill builds a voice profile that records your tone, rhythm, greetings, sign-offs, phrases, and words to avoid. Then it drafts in your voice and checks drafts against it.",
+    "developerName": "Stephen Yang",
+    "category": "Productivity",
+    "capabilities": [
+      "Set up voice",
+      "Draft",
+      "Check"
+    ],
+    "defaultPrompt": [
+      "Set up my voice",
+      "Draft in my voice",
+      "Does this sound like me?"
+    ]
+  }
+}
